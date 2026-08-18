@@ -1,0 +1,150 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 24px;
+  color: #1f2430;
+}
+
+/* Form */
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #e3e5ea;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 28px;
+}
+
+.note-form input,
+.note-form textarea {
+  border: 1px solid #d8dae0;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #4a6cf7;
+}
+
+.note-form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.note-form button {
+  border: none;
+  border-radius: 6px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #4a6cf7;
+  color: #ffffff;
+}
+
+.note-form button:hover {
+  background-color: #3a58d0;
+}
+
+.note-form button.secondary {
+  background-color: #eceef2;
+  color: #1f2430;
+}
+
+.note-form button.secondary:hover {
+  background-color: #dfe2e8;
+}
+
+/* Notes grid */
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.note-card {
+  background: #ffffff;
+  border: 1px solid #e3e5ea;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.note-card h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.note-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #4c5262;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.note-card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 6px;
+}
+
+.note-date {
+  font-size: 12px;
+  color: #9298a5;
+}
+
+.note-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.link-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 13px;
+  color: #4a6cf7;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.link-btn.danger {
+  color: #e0523f;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9298a5;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+.error-banner {
+  background: #fde8e6;
+  color: #c0392b;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
